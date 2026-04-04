@@ -1,0 +1,60 @@
+========================================
+  实时入侵检测系统 - Web可视化版本
+========================================
+
+【运行步骤】
+
+1. 安装依赖包
+   pip install flask scapy pandas numpy scikit-learn xgboost joblib
+
+2. 确保已完成数据预处理和模型训练
+   - 运行 data_preprocessing.py
+   - 运行 train_xgboost.py
+
+3. 启动Web应用
+   【终端 - 启动Web服务器】
+   cd D:\biyesheji\scripts
+   python web_app.py
+
+4. 打开浏览器访问
+   http://localhost:5000
+
+
+【功能特性】
+
+✅ 实时统计面板
+   - 总数据包数量
+   - 正常流量计数
+   - 攻击检测计数
+   - 检测率百分比
+
+✅ 实时检测结果表格
+   - 时间戳
+   - 源IP地址
+   - 目标IP地址
+   - 协议类型
+   - 检测状态（正常/攻击）
+   - 置信度可视化条
+
+✅ 自动刷新
+   - 每2秒自动更新数据
+   - 无需手动刷新页面
+
+
+【注意事项】
+
+⚠️ Windows下抓包需要管理员权限
+⚠️ 确保防火墙允许5000端口
+⚠️ 建议Chrome或Edge浏览器访问
+
+
+【故障排除】
+
+Q: 找不到模块 'flask'
+A: pip install flask
+
+Q: 权限不足
+A: 右键 -> 以管理员身份运行
+
+Q: 页面无法访问
+A: 检查web_app.py是否正常运行，查看控制台输出
